@@ -93,6 +93,13 @@ css = tex_vars + "\n" + css + """
 .mx-chip { background: none; color: var(--ink); padding: 0; border-radius: 0; font-size: 22px; }
 .mx-chip em { color: var(--g2); font-size: 17px; }
 .foot .n { font-size: 18px; }
+/* readability pass: small texts that carry information */
+.crisp { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; color: #b9a6ff; }
+.lab.barlab { font-size: 24px; font-weight: 600; color: #45443f; }
+.lab.big { font-size: 26px; font-weight: 600; color: #e9e8e4; }
+.mx-head { top: 298px; }
+.mx-head span { font-size: 20px; }
+.mx-chip em { font-size: 20px; color: #45443f; }
 .course .ck { display: inline-block; font-size: 13px; line-height: 1; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #fff; background: var(--violet); border-radius: 999px; padding: 6px 11px; margin-right: 12px; vertical-align: 3px; }
 """
 
