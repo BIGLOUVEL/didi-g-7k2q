@@ -287,6 +287,13 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 .mx-chip { background: none; color: var(--ink); padding: 0; border-radius: 0; font-size: 22px; }
 .mx-chip em { color: var(--g2); font-size: 17px; }
 .foot .n { font-size: 18px; }
+/* readability pass: small texts that carry information */
+.crisp { display: block; margin-top: 8px; font-size: 22px; font-weight: 600; color: #b9a6ff; }
+.lab.barlab { font-size: 24px; font-weight: 600; color: #45443f; }
+.lab.big { font-size: 26px; font-weight: 600; color: #e9e8e4; }
+.mx-head { top: 298px; }
+.mx-head span { font-size: 20px; }
+.mx-chip em { font-size: 20px; color: #45443f; }
 .course .ck { display: inline-block; font-size: 13px; line-height: 1; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; color: #fff; background: var(--violet); border-radius: 999px; padding: 6px 11px; margin-right: 12px; vertical-align: 3px; }
 
 </style>
@@ -300,14 +307,14 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 <section class="slide hero" data-part="DiDi" data-notes="Martin L., about 10 s. Hello everyone. We are Group G, and today we talk about DiDi: how big data runs a ride-hailing marketplace.">
   <canvas class="fx fill" data-fx="field" data-seed="3" data-pal=".7,1,1,.05" style="position:absolute;inset:0;width:100%;height:100%;z-index:0"></canvas>
   <div class="logo a" style="left:0;right:0;top:250px;justify-content:center;z-index:3"><img src="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiPz4KPHN2ZyBpZD0iX+WbvuWxgl8xIiBkYXRhLW5hbWU9IuWbvuWxgl8xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5OS4yMyAzOC4yMyI+CiAgPGRlZnM+CiAgICA8c3R5bGU+CiAgICAgIC5jbHMtMSB7CiAgICAgICAgZmlsbDogI2ZmZjsKICAgICAgfQogICAgPC9zdHlsZT4KICA8L2RlZnM+CiAgPGc+CiAgICA8cGF0aCBjbGFzcz0iY2xzLTEiIGQ9Ik01NS43NiwyNS4xMWMxLjEtMS4yMSwxLjY1LTIuOTksMS42NS01LjM2cy0uNTUtNC4xMS0xLjY0LTUuMjRjLTEuMDktMS4xMi0yLjczLTEuNjgtNC45MS0xLjY4aC0zdjE0LjA5aDNjMi4xNiwwLDMuNzktLjYsNC45LTEuODFNNDMuNDgsOS4wNmg3LjU3YzMuNjcsMCw2LjM4LjkzLDguMTYsMi44LDEuNzcsMS44NiwyLjY2LDQuNSwyLjY2LDcuODlzLS44OSw2LjE3LTIuNjcsOC4wOGMtMS43OCwxLjkxLTQuNSwyLjg2LTguMTQsMi44NmgtNy41N1Y5LjA2WiIvPgogICAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNNjkuMTYsMzAuNjhoLTQuMjNWMTQuMjVoNC4yM3YxNi40NFpNNjUuMjksOC4xOWMuNDMtLjQzLDEuMDItLjY1LDEuNzYtLjY1czEuMzIuMjIsMS43NS42NWMuNDIuNDMuNjMsMSwuNjMsMS43cy0uMjEsMS4yOS0uNjMsMS43Yy0uNDIuNDEtMSwuNjItMS43NS42MnMtMS4zMy0uMjEtMS43Ni0uNjJjLS40My0uNDEtLjY1LS45OC0uNjUtMS43cy4yMi0xLjI3LjY1LTEuNyIvPgogICAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNODUuMzMsMjUuMTFjMS4xLTEuMjEsMS42NS0yLjk5LDEuNjUtNS4zNnMtLjU1LTQuMTEtMS42NC01LjI0Yy0xLjA5LTEuMTItMi43My0xLjY4LTQuOTEtMS42OGgtM3YxNC4wOWgzYzIuMTYsMCwzLjc5LS42LDQuOS0xLjgxTTczLjA1LDkuMDZoNy41N2MzLjY3LDAsNi4zOC45Myw4LjE2LDIuOCwxLjc3LDEuODYsMi42Niw0LjUsMi42Niw3Ljg5cy0uODksNi4xNy0yLjY3LDguMDhjLTEuNzgsMS45MS00LjUsMi44Ni04LjE0LDIuODZoLTcuNTdWOS4wNloiLz4KICAgIDxwYXRoIGNsYXNzPSJjbHMtMSIgZD0iTTk4LjcyLDMwLjY4aC00LjIzVjE0LjI1aDQuMjN2MTYuNDRaTTk0Ljg2LDguMTljLjQzLS40MywxLjAyLS42NSwxLjc2LS42NXMxLjMyLjIyLDEuNzUuNjVjLjQyLjQzLjYzLDEsLjYzLDEuN3MtLjIxLDEuMjktLjYzLDEuN2MtLjQyLjQxLTEsLjYyLTEuNzUuNjJzLTEuMzMtLjIxLTEuNzYtLjYyYy0uNDMtLjQxLS42NS0uOTgtLjY1LTEuN3MuMjItMS4yNy42NS0xLjciLz4KICA8L2c+CiAgPHBhdGggY2xhc3M9ImNscy0xIiBkPSJNMjkuMjUsMTF2NS4wMWMwLDYuMTctNS4wNSwxMS4xNi0xMS4yNCwxMS4wNS02LjA2LS4xLTEwLjg3LTUuMTctMTAuODctMTEuMjR2LTMuOTZjMC0uNDguMzktLjg3Ljg3LS44N2gyMS4yNHYtNi41OUgxLjdjLS45NCwwLTEuNy43Ni0xLjcsMS43djkuMjljMCwxMC4wMyw4LjAzLDE4LjM1LDE4LjA2LDE4LjQyLDEwLjExLjA3LDE4LjMzLTguMSwxOC4zMy0xOC4ydi00LjYzaC03LjE0WiIvPgo8L3N2Zz4=" alt="DiDi" style="height:260px"></div>
-  <h1 class="t a" style="--d:2;left:0;right:0;top:590px;text-align:center;font-size:76px">How big data runs a ride-hailing marketplace.</h1>
+  <h1 class="t a" style="--d:2;left:0;right:0;top:590px;text-align:center;font-size:76px">Big data at DiDi</h1>
   <p class="lede a" style="--d:3;left:420px;top:712px;width:1080px;text-align:center;color:#fff">From over 100 TB of data a day (2018 figure) to the dispatch, arrival-time and safety decisions behind every ride.</p>
-  <div class="foot" style="color:rgba(255,255,255,.9);font-size:20px"><span>Group G</span><span>Martin Bonan, Albert Vallée-Duval, Antoine Smolar, Martin Louvel, Omar Najar</span></div>
+  <div class="foot" style="color:#fff;font-size:28px;font-weight:600"><span>Group G</span><span>Martin Bonan, Albert Vallée-Duval, Antoine Smolar, Martin Louvel, Omar Najar</span></div>
 </section>
 
 <!-- 1b hook: why DiDi, what we saw in China -->
 <section class="slide" data-part="DiDi" data-notes="Martin L., about 45 s. Why DiDi? Because Antoine and I used it in China, and it surprised us. First, there was a camera in the car: rides can be filmed and recorded. Second, the cars: cities set strict rules, local plates, a minimum size, and DiDi even designed its own car with BYD, the D1. Third, we felt the app collected data at every step: our location, face checks, even our voice. So we asked ourselves one question: how does DiDi turn all this data into decisions? That is what we answer in the next ten minutes.">
-  <h2 class="t a" style="left:96px;top:140px;width:860px;font-size:76px">Why DiDi? Because of what we saw in China.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:860px;font-size:76px">Why DiDi</h2>
   <p class="lede a" style="--d:1;left:96px;top:330px;width:820px">Two of us used DiDi in China. Three things stood out.</p>
   <div class="rows a" style="--d:2;left:96px;top:440px;width:860px">
     <div style="grid-template-columns:1fr"><div><p class="k" style="font-size:30px">A camera in the car</p><p class="body" style="margin-top:6px">Rides can be filmed and recorded, for safety.</p></div></div>
@@ -315,7 +322,6 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
     <div style="grid-template-columns:1fr"><div><p class="k" style="font-size:30px">Data at every step</p><p class="body" style="margin-top:6px">Location, face checks and voice, from booking to drop-off.</p></div></div>
   </div>
   <div class="flag a" style="--d:2;left:1080px;top:200px;width:744px;height:496px;transform:rotate(1.5deg)"><svg viewBox="0 0 660 440" aria-hidden="true"><polygon points="110.0,44.0 124.8,89.6 172.8,89.6 134.0,117.8 148.8,163.4 110.0,135.2 71.2,163.4 86.0,117.8 47.2,89.6 95.2,89.6" fill="#ffde00"/><polygon points="201.1,55.3 211.6,43.3 203.4,29.6 218.1,35.8 228.6,23.8 227.2,39.7 241.9,45.9 226.3,49.5 224.9,65.4 216.7,51.7" fill="#ffde00"/><polygon points="242.2,91.1 256.6,84.1 254.3,68.2 265.4,79.7 279.8,72.7 272.3,86.8 283.4,98.3 267.7,95.5 260.2,109.7 258.0,93.9" fill="#ffde00"/><polygon points="242.8,148.0 258.8,147.4 263.2,132.0 268.7,147.0 284.7,146.5 272.1,156.3 277.6,171.3 264.3,162.4 251.7,172.3 256.1,156.9" fill="#ffde00"/><polygon points="202.8,184.3 217.8,189.9 227.8,177.4 227.0,193.4 242.0,199.0 226.6,203.2 225.8,219.2 217.0,205.9 201.6,210.1 211.6,197.6" fill="#ffde00"/></svg></div>
-  <p class="lab a" style="--d:3;left:1080px;top:740px;width:744px"><b style="font-size:40px;font-family:'PingFang SC','Hiragino Sans GB','Noto Sans SC','Microsoft YaHei',sans-serif">滴滴出行</b>DiDi’s name in Chinese</p>
   <div class="a" style="--d:4;left:96px;right:96px;top:890px;border-top:1px solid var(--line);padding-top:26px;z-index:3">
     <p class="lede" style="font-size:36px">So we asked: <span class="gtext2">how does DiDi turn all this data into decisions?</span></p>
   </div>
@@ -324,7 +330,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 2 plan -->
 <section class="slide" data-part="DiDi" data-notes="Martin L., about 15 s. First, who DiDi is and what data it collects. Then four use cases and the methods behind them, linked to our course. Then the issues and scandals, and our takeaways.">
-  <h2 class="t a" style="left:96px;top:250px;width:680px;font-size:76px">What we cover in 10 to 12 minutes.</h2>
+  <h2 class="t a" style="left:96px;top:250px;width:680px;font-size:76px">Plan</h2>
   <p class="lede a" style="--d:1;left:96px;top:600px;width:620px">Four real use cases, each mapped to a method from our course, and a critical look at the data behind them.</p>
   <div class="rows a" style="--d:2;left:860px;top:250px;width:964px">
     <div style="grid-template-columns:96px 330px 1fr"><span class="num" style="font-size:40px;color:var(--g1)">1</span><span class="k" style="font-size:28px">DiDi and its data</span><p class="lede">Business model, what data, from whom</p></div>
@@ -339,12 +345,12 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 <!-- 3 the company and business model: 10,000 dots = 10 billion trips -->
 <section class="slide" data-part="DiDi" data-notes="Martin L., about 45 s. DiDi is based in Beijing, and it is one of the largest ride-hailing platforms in the world. Its business model is a two-sided marketplace: riders pay for each trip, drivers get most of the fare, and DiDi keeps a commission, about 14 percent on average in 2024, according to a press report. In 2018 it had 550 million users and more than 30 million drivers. Each dot on the right is one million trips: about 10 billion trips a year. Antoine will now show you the data behind this.">
   <canvas class="paper" data-scene="dots" data-cfg='{"x":1000,"y":250,"cols":125,"rows":80,"step":6.6,"tint":true,"lit":[]}'></canvas>
-  <h2 class="t a" style="left:96px;top:140px;width:820px;font-size:72px">One of the largest ride-hailing platforms in the world.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:820px;font-size:72px">The company</h2>
   <div class="sheet a" style="--d:2;left:96px;top:410px;width:800px;height:390px;transform:rotate(-1.5deg);padding:54px 62px">
     <p class="t m" style="position:static;font-size:44px">Riders pay per trip. Drivers get most of the fare, DiDi keeps a commission.</p>
     <p class="lede" style="margin-top:24px;font-size:26px">DiDi is a marketplace based in Beijing that connects riders and drivers. Its commission was about 14% on average in 2024 (press report).</p>
   </div>
-  <p class="small a" style="--d:3;left:1000px;top:800px;width:825px">10,000 dots: each one stands for 1 million passenger trips a year. About 10 billion in all.</p>
+  <p class="lede a" style="--d:3;left:1000px;top:790px;width:825px;font-size:30px"><b style="color:#fff">About 10 billion trips a year.</b> Each dot is 1 million trips.</p>
   <div class="a" style="--d:4;left:96px;right:96px;top:880px;display:grid;grid-template-columns:repeat(3,1fr);gap:56px;border-top:1px solid var(--line);padding-top:24px;z-index:3">
     <p class="body"><b style="color:#fff">550 million users in 2018,</b> across taxi, private car and Hitch car-pooling services.</p>
     <p class="body"><b style="color:#fff">Over 30 million registered drivers</b> the same year.</p>
@@ -355,7 +361,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 4 the data: 100 TB a day -->
 <section class="slide light" data-part="DiDi" data-notes="Antoine S., about 30 s. Thanks Martin. In 2018, DiDi generated more than 100 terabytes of data every day, with 40 billion routing requests and 15 billion location points daily. This is exactly big data as defined in session 1: volume, velocity, because matching happens in real time, and variety.">
-  <h2 class="t a" style="left:96px;top:140px;width:1700px;font-size:72px">In 2018, DiDi’s platform generated over 100 TB of data a day.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1700px;font-size:72px">Data volume</h2>
   <div class="rows a" style="--d:2;left:96px;top:350px;width:1728px">
     <div style="grid-template-columns:1fr"><p class="lede" style="font-size:40px;color:var(--ink)"><b>Over 100 terabytes a day:</b> about the storage of 400 laptops with 256 GB each (our calculation).</p></div>
     <div style="grid-template-columns:1fr"><p class="lede" style="font-size:40px;color:var(--ink)"><b>More than 40 billion routing requests a day:</b> each one asks for a way from A to B.</p></div>
@@ -386,7 +392,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
     <circle cx="1250" cy="640" r="11" fill="#fff"/>
     <path d="M1700 528c0 0-22-24-22-40a22 22 0 0 1 44 0c0 16-22 40-22 40z" fill="#ff7a00"/><circle cx="1700" cy="488" r="8" fill="#2b2b2a"/>
   </svg>
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">One ride, and everything DiDi records along the way.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">What DiDi collects</h2>
   <p class="course a" style="--d:1;left:96px;top:236px;width:1500px">Each stream has a data type: <span class="chip s">structured</span>, <span class="chip m">semi-structured</span> or <span class="chip u">unstructured</span>.</p>
   <div class="ann a" style="--d:2;left:330px;top:318px;width:330px"><b>Driver, before the shift</b>Facial recognition check<span class="chip u">Unstructured: images</span></div>
   <div class="ann a" style="--d:3;left:1000px;top:318px;width:380px"><b>In the car</b>Audio and video recording<span class="chip u">Unstructured: audio, video</span></div>
@@ -400,15 +406,15 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 <!-- 6 the loop: one sheet torn in four steps -->
 <section class="slide" data-part="DiDi" data-notes="Antoine S., about 40 s. Every use case follows the same loop: collect, store, model, decide. It matches the CRISP-DM process from session 5: data understanding, data preparation, model building, then evaluation with A/B tests, which compare two versions on real rides, and deployment. And like CRISP-DM, the loop never stops. Albert will now show you four use cases.">
   <canvas class="paper" data-scene="row" data-cfg='{"x":96,"y":360,"w":1674,"h":170,"gap":18,"items":[{"v":1,"style":"grad","tex":"t2"},{"v":1,"style":"grad","tex":"t2"},{"v":1,"style":"grad","tex":"t2"},{"v":1,"style":"grad","tex":"t2"}]}'></canvas>
-  <h2 class="t a" style="left:96px;top:140px;width:1600px;font-size:72px">From raw data to a decision: the loop behind every ride.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1600px;font-size:72px">The data loop</h2>
   <p class="lab" style="left:128px;top:392px"><span style="color:rgba(255,255,255,.85);font-weight:700">1</span><b style="font-size:46px;margin-top:6px">Collect</b></p>
   <p class="lab" style="left:564px;top:392px"><span style="color:rgba(255,255,255,.85);font-weight:700">2</span><b style="font-size:46px;margin-top:6px">Store</b></p>
   <p class="lab" style="left:1001px;top:392px"><span style="color:rgba(255,255,255,.85);font-weight:700">3</span><b style="font-size:46px;margin-top:6px">Model</b></p>
   <p class="lab" style="left:1437px;top:392px"><span style="color:rgba(255,255,255,.85);font-weight:700">4</span><b style="font-size:46px;margin-top:6px">Decide</b></p>
-  <p class="body a" style="--d:2;left:96px;top:570px;width:390px">GPS, orders, routes, ratings<br><span class="small">CRISP-DM: data understanding</span></p>
-  <p class="body a" style="--d:2;left:533px;top:570px;width:390px">Real-time and analytical platforms<br><span class="small">CRISP-DM: data preparation</span></p>
-  <p class="body a" style="--d:2;left:969px;top:570px;width:390px">Machine learning, deep learning, reinforcement learning<br><span class="small">CRISP-DM: model building</span></p>
-  <p class="body a" style="--d:2;left:1406px;top:570px;width:400px">Who gets which ride, at what ETA, where to meet<br><span class="small">CRISP-DM: evaluation (A/B tests), deployment</span></p>
+  <p class="body a" style="--d:2;left:96px;top:570px;width:390px">GPS, orders, routes, ratings<br><span class="crisp">CRISP-DM: data understanding</span></p>
+  <p class="body a" style="--d:2;left:533px;top:570px;width:390px">Real-time and analytical platforms<br><span class="crisp">CRISP-DM: data preparation</span></p>
+  <p class="body a" style="--d:2;left:969px;top:570px;width:390px">Machine learning, deep learning, reinforcement learning<br><span class="crisp">CRISP-DM: model building</span></p>
+  <p class="body a" style="--d:2;left:1406px;top:570px;width:400px">Who gets which ride, at what ETA, where to meet<br><span class="crisp">CRISP-DM: evaluation (A/B tests), deployment</span></p>
   <div class="a" style="--d:4;left:96px;right:96px;top:790px;border-top:1px solid var(--line);padding-top:26px;z-index:3">
     <p class="lede" style="font-size:34px;max-width:1500px">DiDi describes its “brain” as big data, machine learning and cloud computing, <span class="gtext2">with data as the fuel for AI.</span></p>
   </div>
@@ -417,7 +423,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 7 use case 1: dispatch -->
 <section class="slide" data-part="DiDi" data-notes="Albert, about 60 s. Use case one: order dispatch, so which driver gets which order. The simple answer would be the nearest driver. DiDi does better: its algorithm tries matches, measures the result and improves. This is called reinforcement learning, and it finds the match that pays off over the next trips. In our course, this is prescriptive analytics: the assignment model from session 10, matching drivers to orders, with values predicted from data. The results: in A/B tests, where two versions run side by side on real rides, driver income went up 1.3 percent, and the earlier system cut idle time by up to 36 percent.">
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">Order dispatch: an algorithm learns which driver should get each order.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">Use case 1: order dispatch</h2>
   <div class="sheet a" style="--d:2;left:96px;top:370px;width:800px;height:400px;transform:rotate(-1.5deg)">
     <p class="t m" style="position:static;font-size:46px">DiDi picks the match that pays off over the next trips.</p>
     <p class="lede" style="margin-top:28px;font-size:28px">The closest car is the simple answer. DiDi’s algorithm tries matches, measures the result and improves: this is called reinforcement learning.</p>
@@ -435,7 +441,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 8 use case 2: ETA -->
 <section class="slide" data-part="DiDi" data-notes="Albert, about 40 s. Use case two: the estimated time of arrival. Given a departure time and a route, how long will the trip take? The answer is a number of minutes, so it is a regression problem, like in session 5, judged on the prediction error. DiDi uses a deep neural network, published at KDD 2018, a leading data science conference. It matters for the price, the routing, and customer trust.">
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:70px">Estimated time of arrival: predicting how long each trip will take.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:70px">Use case 2: arrival time</h2>
   <div class="sheet a" style="--d:1;--bgc:#2f74f5;left:76px;top:380px;width:760px;height:300px;transform:rotate(-5deg)"></div>
   <div class="sheet orange a" style="--d:2;left:96px;top:360px;width:780px;height:330px;transform:rotate(-1.4deg);padding:52px 60px">
     <p class="t m" style="position:static;font-size:52px;color:#fff">Given a departure time and a route, how long will the trip take?</p>
@@ -456,12 +462,12 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 <!-- 9 use case 3: indicators, bars to scale (100% = 960 px) -->
 <section class="slide light" data-part="DiDi" data-notes="Albert, about 40 s. Use case three: where you go and where to meet. Guessing your destination is a classification problem, from session 6: DiDi says it is right up to 90 percent of the time, in 2 milliseconds. The suggested pick-up points come from clustering past pick-ups, like k-means in session 8, and 75 percent of orders use one. Careful: these are company figures from 2018, and the five bars are separate indicators. Omar continues with safety.">
   <canvas class="paper" data-scene="strips" data-cfg='{"light":true,"items":[{"x":96,"y":380,"w":901,"h":52,"style":"grad","tex":"t2"},{"x":96,"y":492,"w":864,"h":52,"style":"grad","tex":"t2"},{"x":96,"y":604,"w":720,"h":52,"style":"grad","tex":"t2"},{"x":96,"y":716,"w":336,"h":52,"style":"#161616"},{"x":96,"y":828,"w":192,"h":52,"style":"#161616"}]}'></canvas>
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:66px">Predicting where you go and where to meet: the indicators DiDi reports.</h2>
-  <p class="lab" style="left:96px;top:346px">Five-star rides</p><p class="val" style="left:1021px;top:390px;font-size:30px">93.9%</p>
-  <p class="lab" style="left:96px;top:458px">Destination predicted correctly</p><p class="val" style="left:984px;top:502px;font-size:30px">90%</p>
-  <p class="lab" style="left:96px;top:570px">Orders using a suggested pick-up point</p><p class="val" style="left:840px;top:614px;font-size:30px">75%</p>
-  <p class="lab" style="left:96px;top:682px">Rides confirmed without a call</p><p class="val" style="left:456px;top:726px;font-size:30px">35%</p>
-  <p class="lab" style="left:96px;top:794px">Pick-ups within 3 minutes</p><p class="val" style="left:312px;top:838px;font-size:30px">20%</p>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:66px">Use case 3: destination and pick-up</h2>
+  <p class="lab barlab" style="left:96px;top:346px">Five-star rides</p><p class="val" style="left:1021px;top:390px;font-size:30px">93.9%</p>
+  <p class="lab barlab" style="left:96px;top:458px">Destination predicted correctly</p><p class="val" style="left:984px;top:502px;font-size:30px">90%</p>
+  <p class="lab barlab" style="left:96px;top:570px">Orders using a suggested pick-up point</p><p class="val" style="left:840px;top:614px;font-size:30px">75%</p>
+  <p class="lab barlab" style="left:96px;top:682px">Rides confirmed without a call</p><p class="val" style="left:456px;top:726px;font-size:30px">35%</p>
+  <p class="lab barlab" style="left:96px;top:794px">Pick-ups within 3 minutes</p><p class="val" style="left:312px;top:838px;font-size:30px">20%</p>
   <div class="rows a" style="--d:3;left:1240px;top:340px;width:584px">
     <div style="grid-template-columns:1fr"><p class="body"><b style="color:var(--ink)">2 milliseconds</b> to guess the destination, with accuracy up to 90%.</p></div>
     <div style="grid-template-columns:1fr"><p class="body"><b style="color:var(--ink)">Over 30 million</b> recommended pick-up points.</p></div>
@@ -471,14 +477,14 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
     <p class="course">Guessing the destination is a <b style="color:var(--ink)">classification</b> problem, judged by accuracy.</p>
     <p class="course">Pick-up points come from <b style="color:var(--ink)">clustering</b> past pick-up locations.</p>
   </div>
-  <p class="small" style="position:absolute;left:96px;top:920px;width:1100px;z-index:3">All figures are company-reported, from 2018. The five bars are separate indicators.</p>
+  <p class="course" style="position:absolute;left:96px;top:915px;width:1100px;z-index:3">Company figures from 2018. Each bar is a separate indicator.</p>
   <div class="foot"><span></span><span class="n"></span></div>
 </section>
 
 <!-- 10 use case 4: safety, the ride as a torn timeline -->
 <section class="slide" data-part="DiDi" data-notes="Omar, about 30 s. Thanks Albert. Use case four: safety. Before the ride, risky orders are excluded. During the ride, live location and emergency help; in 2023, DiDi made 1.79 billion automatic calls reminding people to wear seat belts. After the ride, an algorithm settles disputes. And behind the scenes, fraud detection, which is classification or outlier detection.">
   <canvas class="paper" data-scene="row" data-cfg='{"x":96,"y":360,"w":1674,"h":120,"gap":18,"items":[{"v":1,"style":"grad","tex":"t3"},{"v":1,"style":"grad","tex":"t3"},{"v":1,"style":"grad","tex":"t3"},{"v":1,"style":"#5a5a57"}]}'></canvas>
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:66px">Safety, fraud and fair disputes: data used to protect the marketplace.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:66px">Use case 4: safety</h2>
   <p class="lab" style="left:128px;top:402px"><b style="font-size:34px">Before the ride</b></p>
   <p class="lab" style="left:564px;top:402px"><b style="font-size:34px">During the ride</b></p>
   <p class="lab" style="left:1001px;top:402px"><b style="font-size:34px">After the ride</b></p>
@@ -497,7 +503,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 10b the camera in the car: a dashcam viewfinder -->
 <section class="slide" data-part="DiDi" data-notes="Omar, about 45 s. And here is the feature that struck Martin and Antoine: the camera in the car. After two passengers were killed in 2018, DiDi tested video recording in 20 cities, then made audio recording a condition of the ride: you accept, or the order is cancelled. By 2019, 20 percent of rides were filmed. The recordings are encrypted and deleted after seven days if there is no dispute. In course terms, it is unstructured data, and DiDi keeps it as evidence for disputes. But riders complained about their privacy.">
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">The camera in the car: every ride can become evidence.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">The in-car camera</h2>
   <div class="rows a" style="--d:2;left:96px;top:320px;width:760px">
     <div style="grid-template-columns:170px 1fr"><span class="k" style="font-size:28px">Jul 2018</span><p class="body"><b style="color:#fff">Video tested in 20 cities</b>, in cars fitted with a camera. The passenger chooses.</p></div>
     <div style="grid-template-columns:170px 1fr"><span class="k" style="font-size:28px">Sep 2018</span><p class="body"><b style="color:#fff">Audio becomes a condition:</b> accept it, or the order is cancelled.</p></div>
@@ -509,9 +515,8 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
     <i class="br tl"></i><i class="br tr"></i><i class="br bl"></i><i class="br bri"></i>
     <p class="rec"><span></span></p>
     <p class="t m" style="position:absolute;left:90px;right:90px;top:150px;font-size:54px;color:#fff;text-shadow:0 2px 30px rgba(0,0,0,.4)">Recordings are encrypted, then deleted after 7 days if there is no dispute.</p>
-    <div class="share"><p>20% of rides were filmed in 2019</p><div><span style="width:20%"></span></div></div>
   </div>
-  <p class="small a" style="--d:4;left:940px;top:860px;width:884px">Drivers and riders cannot open the recordings. DiDi’s safety team uses them to settle complaints.</p>
+  <p class="body a" style="--d:4;left:940px;top:860px;width:884px;color:#fff">Only DiDi’s safety team can open the recordings.</p>
   <div class="a" style="--d:5;left:96px;right:96px;top:930px;z-index:3">
     <p class="course">Audio and video are <b style="color:#fff">unstructured data</b>. DiDi keeps them as evidence for disputes.</p>
   </div>
@@ -523,7 +528,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
   <div class="mx-col" style="left:420px;background:rgba(0,0,0,.045)"></div>
   <div class="mx-col halftone" style="left:900px"></div>
   <div class="mx-col grad" style="left:1380px"></div>
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">Each use case maps to a method from our course.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:68px">Course methods</h2>
   <p class="mx-head" style="left:444px">Descriptive<span>What happened?</span></p>
   <p class="mx-head" style="left:924px">Predictive<span>What will happen?</span></p>
   <p class="mx-head" style="left:1404px">Prescriptive<span>What should we do?</span></p>
@@ -538,18 +543,18 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
   <p class="k mx-name" style="top:730px">Destination</p>
   <div class="mx-chip" style="left:924px;top:724px"><b>Classification</b><em>session 6: accuracy up to 90%</em></div>
   <p class="k mx-name" style="top:814px">Fraud and risk</p>
-  <div class="mx-chip" style="left:924px;top:808px"><b>Classification, outliers</b><em>sessions 5 to 7: no public figure</em></div>
+  <div class="mx-chip" style="left:924px;top:808px"><b>Classification, outliers</b><em>sessions 5 and 8: no public figure</em></div>
   <p class="k mx-name" style="top:898px">Dispatch</p>
-  <div class="mx-chip" style="left:1404px;top:892px"><b>Assignment optimization</b><em>session 10: A/B tests: +1.3% income</em></div>
+  <div class="mx-chip" style="left:1404px;top:892px"><b>Assignment optimization</b><em>session 10: +1.3% income in A/B tests</em></div>
   <div class="foot"><span></span><span class="n"></span></div>
 </section>
 
 <!-- 12 the data platform: four engines become one -->
 <section class="slide" data-part="DiDi" data-notes="Omar, about 30 s. Behind all this, the data platform. DiDi used four analytics engines, and users were confused. In 2023 it moved to one engine, StarRocks. These are OLAP engines, built to analyse data. The OLTP systems from session 1 are the ones that record each trip. The vendor claims 80 percent lower cost, but it is the vendor&#x27;s own claim. Martin will now talk about the issues.">
   <canvas class="paper" data-scene="strips" data-cfg='{"items":[{"x":96,"y":390,"w":560,"h":72,"style":"#5a5a57"},{"x":96,"y":486,"w":560,"h":72,"style":"#5a5a57"},{"x":96,"y":582,"w":560,"h":72,"style":"#5a5a57"},{"x":96,"y":678,"w":560,"h":72,"style":"#5a5a57"},{"x":1000,"y":390,"w":824,"h":360,"style":"grad","tex":"t3"}]}'></canvas>
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:66px">A 2023 vendor case study: DiDi moves its analytics to a single engine.</h2>
-  <p class="lab" style="left:96px;top:340px;z-index:3">Before: four analytics engines</p>
-  <p class="lab" style="left:1000px;top:340px;z-index:3">After: one engine</p>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:66px">The data platform</h2>
+  <p class="lab big" style="left:96px;top:330px;z-index:3">Before: four engines</p>
+  <p class="lab big" style="left:1000px;top:330px;z-index:3">After: one engine</p>
   <p class="lab" style="left:128px;top:410px"><b>Apache Druid</b></p>
   <p class="lab" style="left:128px;top:506px"><b>Apache Kylin</b></p>
   <p class="lab" style="left:128px;top:602px"><b>Presto</b></p>
@@ -566,7 +571,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 13 issues, ethics, what's next: one timeline -->
 <section class="slide" data-part="DiDi" data-notes="Martin B., about 45 s. Thanks Omar. Data protects riders, but it also got DiDi into trouble. 2018: two Hitch passengers were murdered, and DiDi suspended the service. 2021: DiDi listed in New York, and two days later China opened a cybersecurity review, and its apps were removed. 2022: a fine of 8 billion yuan, about 1.2 billion dollars, for collecting user data illegally, including face data. The apps came back in 2023. And next: robotaxis, already in driverless trials in Beijing and Guangzhou.">
-  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:70px">The data that protects riders also earned DiDi a $1.2bn fine in 2022.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1728px;font-size:70px">Scandals and regulation</h2>
   <div class="tl-axis a" style="--d:1"></div>
   <div class="tl-dot" style="left:200px"></div><p class="tl-y" style="left:200px">2018</p>
   <div class="tl-dot" style="left:580px"></div><p class="tl-y" style="left:580px">2021</p>
@@ -587,7 +592,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- 14 critical view -->
 <section class="slide light" data-part="DiDi" data-notes="Martin B., about 30 s. We also want to be critical of our own sources. Most figures come from DiDi or its partners, with no independent audit, and many are from 2018. The gains look small, 1.3 percent, but on billions of trips they are huge. And more data always means more privacy risk.">
-  <h2 class="t a" style="left:96px;top:250px;width:640px;font-size:80px">What the numbers do and do not tell us.</h2>
+  <h2 class="t a" style="left:96px;top:250px;width:640px;font-size:80px">Limits of our figures</h2>
   <div class="rows a" style="--d:2;left:860px;top:230px;width:964px">
     <div style="grid-template-columns:320px 1fr"><span class="k" style="font-size:30px">Source reliability</span><p class="body">Most indicators come from DiDi or from vendors that work with DiDi. We found no independent audit.</p></div>
     <div style="grid-template-columns:320px 1fr"><span class="k" style="font-size:30px">Age of the data</span><p class="body">Platform volumes are from 2018, the dispatch paper from 2022, the other cases from 2023. We found no verified current figure.</p></div>
@@ -600,18 +605,18 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 <!-- 15 takeaways: three levels, rising bars -->
 <section class="slide" data-part="DiDi" data-notes="Martin B., about 30 s. To conclude: DiDi uses the three levels of analytics from our course. Descriptive: what happened. Predictive: what will happen. Prescriptive: what should we do. As session 9 says, the first two are the foundation for the third.">
   <canvas class="paper" data-scene="strips" data-cfg='{"items":[{"x":96,"y":900,"w":300,"h":180,"dir":"v","style":"#5a5a57"},{"x":672,"y":900,"w":300,"h":300,"dir":"v","style":"halftone","tex":"t2","cell":9},{"x":1248,"y":900,"w":300,"h":420,"dir":"v","style":"grad","tex":"t2"}],"stagger":0.2}'></canvas>
-  <h2 class="t a" style="left:96px;top:140px;width:1600px;font-size:72px">DiDi uses all three levels of analytics, and they feed each other.</h2>
+  <h2 class="t a" style="left:96px;top:140px;width:1600px;font-size:72px">Three levels of analytics</h2>
   <p class="course a" style="--d:1;left:96px;top:330px;width:1000px">Descriptive and predictive analytics are the foundation for prescriptive decisions.</p>
-  <div class="lab a" style="--d:2;left:426px;top:724px;width:220px"><b style="font-size:34px">Descriptive</b><span style="color:#fff">What happened?</span><p style="margin-top:12px;font-size:17px">Service quality indicators, ratings, trip statistics</p></div>
-  <div class="lab a" style="--d:3;left:1002px;top:604px;width:220px"><b style="font-size:34px">Predictive</b><span style="color:#fff">What will happen?</span><p style="margin-top:12px;font-size:17px">ETA, destination, demand and supply forecasting</p></div>
-  <div class="lab a" style="--d:4;left:1578px;top:484px;width:246px"><b style="font-size:34px">Prescriptive</b><span style="color:#fff">What should we do?</span><p style="margin-top:12px;font-size:17px">Order dispatch: which driver gets which order</p></div>
+  <div class="lab a" style="--d:2;left:426px;top:724px;width:220px"><b style="font-size:34px">Descriptive</b><span style="color:#fff">What happened?</span><p style="margin-top:12px;font-size:22px;color:#e9e8e4;line-height:1.3">Service quality indicators, ratings, trip statistics</p></div>
+  <div class="lab a" style="--d:3;left:1002px;top:604px;width:220px"><b style="font-size:34px">Predictive</b><span style="color:#fff">What will happen?</span><p style="margin-top:12px;font-size:22px;color:#e9e8e4;line-height:1.3">ETA, destination, demand and supply forecasting</p></div>
+  <div class="lab a" style="--d:4;left:1578px;top:484px;width:246px"><b style="font-size:34px">Prescriptive</b><span style="color:#fff">What should we do?</span><p style="margin-top:12px;font-size:22px;color:#e9e8e4;line-height:1.3">Order dispatch: which driver gets which order</p></div>
   <div class="foot"><span></span><span class="n"></span></div>
 </section>
 
 <!-- 16 closing -->
 <section class="slide hero" data-part="DiDi" data-notes="Martin B., about 15 s. So where is DiDi&#x27;s edge? In closing the loop. Every ride is predicted, decided, measured, and used to learn again.">
   <canvas class="paper" data-scene="dots" data-cfg='{"x":0,"y":0,"cols":160,"rows":90,"step":12,"flood":true,"skipBottom":9,"lit":[],"printT":9}'></canvas>
-  <h2 class="t a" style="left:96px;top:520px;width:1700px;font-size:112px;line-height:.94;text-shadow:0 2px 30px rgba(0,0,0,.35)">DiDi’s edge comes from closing the loop.</h2>
+  <h2 class="t a" style="left:96px;top:520px;width:1700px;font-size:112px;line-height:.94;text-shadow:0 2px 30px rgba(0,0,0,.35)">Closing the loop</h2>
   <p class="lede a" style="--d:2;left:96px;top:800px;width:1400px;font-size:36px;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.45)">Every ride is predicted, decided, measured with A/B tests, and used to learn again.</p>
   <div class="foot shadow" style="color:#fff"><span></span><span class="n"></span></div>
 </section>
@@ -668,7 +673,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- appendix Q&A 1 -->
 <section class="slide light" data-part="Appendix" data-notes="Appendix for the debate, not presented. Short answers to the questions other teams are likely to ask.">
-  <h2 class="t a" style="left:96px;top:140px;font-size:64px">Questions we expect, and our answers</h2>
+  <h2 class="t a" style="left:96px;top:140px;font-size:64px">Expected questions</h2>
   <div class="rows a" style="--d:2;left:96px;top:280px;width:1728px">
     <div style="grid-template-columns:620px 1fr"><span class="k" style="font-size:25px;line-height:1.25">How does DiDi make money?</span><p class="body" style="font-size:22px">A commission on each trip: about 14% on average in 2024 (press report). DiDi says much of it goes back to drivers and riders as subsidies.</p></div>
     <div style="grid-template-columns:620px 1fr"><span class="k" style="font-size:25px;line-height:1.25">Why not just send the nearest driver?</span><p class="body" style="font-size:22px">The nearest driver is the best choice for one order only. DiDi also counts where each driver ends up next, and A/B tests showed +1.3% driver income.</p></div>
@@ -681,7 +686,7 @@ canvas.paper { position: absolute; left: 0; top: 0; width: 1920px; height: 1080p
 
 <!-- appendix Q&A 2 -->
 <section class="slide light" data-part="Appendix" data-notes="Appendix for the debate, not presented. Short answers to the questions other teams are likely to ask.">
-  <h2 class="t a" style="left:96px;top:140px;font-size:64px">More questions, and our answers</h2>
+  <h2 class="t a" style="left:96px;top:140px;font-size:64px">Expected questions, part 2</h2>
   <div class="rows a" style="--d:2;left:96px;top:280px;width:1728px">
     <div style="grid-template-columns:620px 1fr"><span class="k" style="font-size:25px;line-height:1.25">How reliable are your figures?</span><p class="body" style="font-size:22px">Most come from DiDi or its vendors, often from 2018. We found no independent audit. Session 2 calls these two limits source reliability and data currency.</p></div>
     <div style="grid-template-columns:620px 1fr"><span class="k" style="font-size:25px;line-height:1.25">What happened after the 2022 fine?</span><p class="body" style="font-size:22px">New user sign-ups resumed and the apps returned to Chinese app stores in January 2023, about 18 months after they were pulled.</p></div>
